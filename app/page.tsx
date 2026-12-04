@@ -61,7 +61,27 @@ const skillGroups = [
 
 const experience = [
   {
-    date: "APR 2026 — JUN 2026",
+    date: "Aug 2026 — Present",
+    role: "Embedded Software Engineer",
+    company: "V-Bro Tech India Private Limited",
+    points: [
+      "Working on the development and implementation of numerical protection relays, including Overcurrent Protection (OCR), Differential Protection (DPR), and Wrong Phase Coupling Protection (WPCP).",
+
+      "Developing and debugging embedded firmware for microcontroller-based numerical protection relay systems.",
+
+      "Working with LPC1768 and i.MX RT1024 microcontrollers for relay control, data acquisition, and protection-related applications.",
+
+      "Implementing and working with protection functions, relay settings, measurement parameters, and fault monitoring logic.",
+
+      "Working with ADC, GPIO, UART, SPI, I2C, and CAN communication interfaces for hardware and firmware integration.",
+
+      "Developing Qt/C++ graphical user interfaces for relay configuration, monitoring, and displaying real-time electrical parameters.",
+
+      "Performing firmware debugging, functional testing, and hardware-software integration to improve relay reliability."
+    ],
+},
+  {
+    date: "APR 2026 — JULY 2026",
     role: "Embedded Software Engineer Intern",
     company: "Adithya Meditech",
     points: [
